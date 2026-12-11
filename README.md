@@ -21,11 +21,11 @@ recommendation algorithm within an interactive web application.
 
 ### Market Analytics
 
-![Market Analytics](screenshots/market_analytics.png)
+![Market Analytics](screenshots/market_analytics.png?v=2)
 
 ### Popularity Estimator
 
-![Popularity Estimator](screenshots/popularity_estimator.png)
+![Popularity Estimator](screenshots/popularity_estimator.png?v=2)
 
 ### Hidden Gems Discovery
 
